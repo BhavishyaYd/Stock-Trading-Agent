@@ -1,0 +1,12 @@
+# Ignore local-only script
+dqn_trader.py
+
+# Bytecode
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Editor
+.vscode/
